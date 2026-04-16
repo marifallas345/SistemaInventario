@@ -1,0 +1,124 @@
+﻿body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #D8D8C0; 
+    color: #000000;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.contenedor {
+    background-color: #FFFFFF; 
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    max-width: 800px;
+    width: 100%;
+}
+
+
+h2 {
+    color: #1693A5; 
+    border-bottom: 2px solid #D8D8C0;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+    .form-group label {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+
+.form-control {
+    font-family: 'Times New Roman', Times, serif;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #D8D8C0;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+    .form-control:focus {
+        outline: none;
+        border-color: #1693A5;
+        box-shadow: 0 0 5px rgba(22, 147, 165, 0.5);
+    }
+
+
+.acciones {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #1693A5; 
+    color: #FFFFFF; 
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: background-color 0.3s ease;
+}
+
+    .btn:hover {
+        background-color: #117584; 
+    }
+
+.mensaje-error {
+    color: #d9534f;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+}
+
+
+.tabla-productos {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+    .tabla-productos th {
+        background-color: #1693A5; 
+        color: #FFFFFF;
+        padding: 12px;
+        text-align: left;
+    }
+
+    .tabla-productos td {
+        border: 1px solid #D8D8C0; 
+        padding: 10px;
+    }
+
+    .tabla-productos tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .tabla-productos tr:hover {
+        background-color: #f1f1f1;
+    }
+
+
+    .tabla-productos a {
+        color: #1693A5;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+        .tabla-productos a:hover {
+            text-decoration: underline;
+        }
